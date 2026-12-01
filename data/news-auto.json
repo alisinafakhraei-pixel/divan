@@ -30,6 +30,21 @@
     "image": "https://images.humanitix.com/i/3aca4764-c5f8-44cf-90b6-9bddd8699de7.png@seo-500.jpg"
   },
   {
+    "id": "nw-auto-20261123-a-persian-affair-irani-m",
+    "slug": "a-persian-affair-irani-mehfil-cafe-opens-in-new-delhi",
+    "title": "A Persian Affair: Irani Mehfil Cafe Opens in New Delhi",
+    "link": "https://www.newindianexpress.com/lifestyle/food/2026/Nov/23/a-persian-affair",
+    "type": "News",
+    "tldr": "Iranian entrepreneur Mehdi Shir Mohammadi launched Irani Mehfil Cafe at the Iran Culture House in New Delhi to showcase Iranian gastronomy and artistic culture. The venue operates as a cultural hub featuring authentic Persian culinary specialties, farm-sourced saffron teas, and an extensive library of regional literature.",
+    "sourceFavicon": "",
+    "submittedBy": "Divan AI",
+    "date": "2026-11-23",
+    "relatedEntityIds": [],
+    "auto": true,
+    "sourceName": "The New Indian Express",
+    "image": "https://cf-images.assettype.com/newindianexpress%2F2026-11-22%2Fr3l5c023%2FScreenshot-2026-11-22-183508.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+  },
+  {
     "id": "nw-auto-20261122-no-more-robot-voice-the-",
     "slug": "no-more-robot-voice-the-australian-startup-giving-people-their-old-voices-back",
     "title": "No More Robot Voice: The Australian Startup Giving People Their Old Voices Back",
@@ -43,36 +58,6 @@
     "auto": true,
     "sourceName": "Forbes Australia",
     "image": "https://www.forbes.com.au/wp-content/uploads/2026/11/2_40c806-e1795386445143.png"
-  },
-  {
-    "id": "nw-auto-20261120-e458-sanaz-yashar-ai-age",
-    "slug": "e458-sanaz-yashar-ai-agents-gone-rogue-the-next-cybersecurity-crisis-and-the-ai",
-    "title": "E458: Sanaz Yashar: AI Agents Gone Rogue, the Next Cybersecurity Crisis, and the AI Arms Race",
-    "link": "https://podcasts.apple.com/de/podcast/e458-sanaz-yashar-ai-agents-gone-rogue-the-next/id1697772657?i=1000803130021&l=en-GB",
-    "type": "Article",
-    "tldr": "Zafran Security co-founder and CEO Sanaz Yashar joined the How I Invest podcast to examine how autonomous AI agents and automated threats are reshaping modern enterprise defense. She detailed how Zafran's risk platform coordinates existing tools to preemptively neutralize exploitable vulnerabilities.",
-    "sourceFavicon": "",
-    "submittedBy": "Divan AI",
-    "date": "2026-11-20",
-    "relatedEntityIds": [],
-    "auto": true,
-    "sourceName": "How I Invest with David Weisburd",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/ce/9d/8fce9da4-a5de-5e02-6448-d0f0af634dd7/mza_11281027486830236746.jpg/1200x1200ECA.PESS01-60.jpg?imgShow=Podcasts221/v4/0f/82/10/0f82101c-dbcd-7ac8-137d-cc65a7a6f199/mza_3089583403479088250.jpg"
-  },
-  {
-    "id": "nw-auto-20261120-iranian-born-investor-ya",
-    "slug": "iranian-born-investor-yasmin-razavi-secures-multi-billion-dollar-windfall-in-ant",
-    "title": "Iranian-Born Investor Yasmin Razavi Secures Multi-Billion-Dollar Windfall in Anthropic IPO",
-    "link": "https://business.smashi.tv/p/anthropic-s-iranian-investor-gta-6-s-gulf-business-tim-hortons-and-israel",
-    "type": "News",
-    "tldr": "Following AI lab Anthropic's historic market debut on the Nasdaq, prominent Iranian-born venture capitalist and Anthropic board member Yasmin Razavi gained widespread recognition for steering Spark Capital's early bet on the company. Her initial $75 million investment on behalf of Spark Capital has yielded an estimated multi-billion-dollar return.",
-    "sourceFavicon": "",
-    "submittedBy": "Divan AI",
-    "date": "2026-11-20",
-    "relatedEntityIds": [],
-    "auto": true,
-    "sourceName": "Smashi Business",
-    "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/publication/logo/d3d4bc5e-6f86-43c6-8568-edfafef7f2c7/Smashi_Vertical_Business_Logo_1x1.png"
   },
   {
     "id": "nw-auto-20261120-how-formaloo-supports-ha",
@@ -91,6 +76,36 @@
     "auto": true,
     "sourceName": "Formaloo",
     "image": "https://cdn.prod.website-files.com/6584d3c7e9c648618ca2ec43/6aec531731c389cd86d5106a_Hero%201600%C3%97900%401x.png"
+  },
+  {
+    "id": "nw-auto-20261120-iranian-born-investor-ya",
+    "slug": "iranian-born-investor-yasmin-razavi-secures-multi-billion-dollar-windfall-in-ant",
+    "title": "Iranian-Born Investor Yasmin Razavi Secures Multi-Billion-Dollar Windfall in Anthropic IPO",
+    "link": "https://business.smashi.tv/p/anthropic-s-iranian-investor-gta-6-s-gulf-business-tim-hortons-and-israel",
+    "type": "News",
+    "tldr": "Following AI lab Anthropic's historic market debut on the Nasdaq, prominent Iranian-born venture capitalist and Anthropic board member Yasmin Razavi gained widespread recognition for steering Spark Capital's early bet on the company. Her initial $75 million investment on behalf of Spark Capital has yielded an estimated multi-billion-dollar return.",
+    "sourceFavicon": "",
+    "submittedBy": "Divan AI",
+    "date": "2026-11-20",
+    "relatedEntityIds": [],
+    "auto": true,
+    "sourceName": "Smashi Business",
+    "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/publication/logo/d3d4bc5e-6f86-43c6-8568-edfafef7f2c7/Smashi_Vertical_Business_Logo_1x1.png"
+  },
+  {
+    "id": "nw-auto-20261120-e458-sanaz-yashar-ai-age",
+    "slug": "e458-sanaz-yashar-ai-agents-gone-rogue-the-next-cybersecurity-crisis-and-the-ai",
+    "title": "E458: Sanaz Yashar: AI Agents Gone Rogue, the Next Cybersecurity Crisis, and the AI Arms Race",
+    "link": "https://podcasts.apple.com/de/podcast/e458-sanaz-yashar-ai-agents-gone-rogue-the-next/id1697772657?i=1000803130021&l=en-GB",
+    "type": "Article",
+    "tldr": "Zafran Security co-founder and CEO Sanaz Yashar joined the How I Invest podcast to examine how autonomous AI agents and automated threats are reshaping modern enterprise defense. She detailed how Zafran's risk platform coordinates existing tools to preemptively neutralize exploitable vulnerabilities.",
+    "sourceFavicon": "",
+    "submittedBy": "Divan AI",
+    "date": "2026-11-20",
+    "relatedEntityIds": [],
+    "auto": true,
+    "sourceName": "How I Invest with David Weisburd",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/ce/9d/8fce9da4-a5de-5e02-6448-d0f0af634dd7/mza_11281027486830236746.jpg/1200x1200ECA.PESS01-60.jpg?imgShow=Podcasts221/v4/0f/82/10/0f82101c-dbcd-7ac8-137d-cc65a7a6f199/mza_3089583403479088250.jpg"
   },
   {
     "id": "nw-auto-20261119-pardeh-restaurant-opens-",
@@ -120,6 +135,24 @@
     "auto": true,
     "sourceName": "Dealroom.co",
     "image": "https://dealroom.co/images/dealroom-og-image.png"
+  },
+  {
+    "id": "nw-auto-20261117-databricks-ceo-ali-ghods",
+    "slug": "databricks-ceo-ali-ghodsi-on-agi-vs-superintelligence",
+    "title": "Databricks CEO Ali Ghodsi on AGI vs Superintelligence",
+    "link": "https://www.thefabulous.co/pod/all-in/databricks-ceo-ali-ghodsi-on-agi-vs-superintelligence/",
+    "type": "Event",
+    "tldr": "Databricks co-founder and CEO Ali Ghodsi appeared on the All-In Podcast to discuss how AI models have already reached original definitions of artificial general intelligence. He demonstrated Databricks' internal autonomous agent workflows and mapped key hurdles for broader enterprise AI adoption.",
+    "sourceFavicon": "",
+    "submittedBy": "Divan AI",
+    "date": "2026-11-17",
+    "relatedEntityIds": [
+      "pp-51",
+      "st-41"
+    ],
+    "auto": true,
+    "sourceName": "All-In Podcast",
+    "image": "https://pod-api.thefabulous.co/public-api/cards/54eea3287bf37ccb75c91cddfb97fb634e9f59ed/1794957750095/og-01-og.png"
   },
   {
     "id": "nw-auto-20261115-nexscale-founder-dr-sood",
