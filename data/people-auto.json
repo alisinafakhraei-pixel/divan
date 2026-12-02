@@ -75,5 +75,31 @@
     "auto": true,
     "sourceName": "How I Invest with David Weisburd",
     "sourceUrl": "https://podcasts.apple.com/de/podcast/e458-sanaz-yashar-ai-agents-gone-rogue-the-next/id1697772657?i=1000803130021&l=en-GB"
+  },
+  {
+    "id": "pp-auto-004",
+    "slug": "ali-ansari",
+    "name": "Ali Ansari",
+    "picture": "",
+    "knownFor": "micro1",
+    "knownForStartupId": "st-auto-002",
+    "title": "CEO",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Ali Ansari is the founder and CEO of micro1, an AI data-labeling and training platform. He previously built and sold an online tutoring business and operated a software agency while studying at UC Berkeley.",
+    "additionalInfo": [
+      {
+        "label": "Source: Forbes",
+        "url": "https://e.vnexpress.net/news/tech/personalities/from-50-ebay-flip-to-2-5b-ai-startup-how-iran-born-ali-ansari-is-closing-in-on-billionaire-status-at-25-5040490.html"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-02",
+    "viewCount": 0,
+    "addedAt": "2026-12-02",
+    "auto": true,
+    "sourceName": "Forbes",
+    "sourceUrl": "https://e.vnexpress.net/news/tech/personalities/from-50-ebay-flip-to-2-5b-ai-startup-how-iran-born-ali-ansari-is-closing-in-on-billionaire-status-at-25-5040490.html"
   }
 ]
