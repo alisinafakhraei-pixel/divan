@@ -101,5 +101,31 @@
     "auto": true,
     "sourceName": "Forbes",
     "sourceUrl": "https://e.vnexpress.net/news/tech/personalities/from-50-ebay-flip-to-2-5b-ai-startup-how-iran-born-ali-ansari-is-closing-in-on-billionaire-status-at-25-5040490.html"
+  },
+  {
+    "id": "pp-auto-005",
+    "slug": "kaveh-zamanian",
+    "name": "Kaveh Zamanian",
+    "picture": "",
+    "knownFor": "Rabbit Hole Spirits",
+    "knownForStartupId": "st-auto-004",
+    "title": "Founder and Master Distiller",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Kaveh Zamanian is a former clinical psychologist who founded the whiskey distillery Rabbit Hole Spirits. He built the brand using innovative culinary approaches to mash bills before partnering with and selling to Pernod Ricard.",
+    "additionalInfo": [
+      {
+        "label": "Source: Whiskey Shenanigans",
+        "url": "https://whiskeyshenanigans.com/how-iranian-immigrant-psychologist-kaveh-zamanian-turned-the-rabbit-hole-upside-down-or-how-to-build-a-great-bourbon/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-03",
+    "viewCount": 0,
+    "addedAt": "2026-12-03",
+    "auto": true,
+    "sourceName": "Whiskey Shenanigans",
+    "sourceUrl": "https://whiskeyshenanigans.com/how-iranian-immigrant-psychologist-kaveh-zamanian-turned-the-rabbit-hole-upside-down-or-how-to-build-a-great-bourbon/"
   }
 ]
