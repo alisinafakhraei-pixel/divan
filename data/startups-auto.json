@@ -60,5 +60,65 @@
     "auto": true,
     "sourceName": "Forbes",
     "sourceUrl": "https://e.vnexpress.net/news/tech/personalities/from-50-ebay-flip-to-2-5b-ai-startup-how-iran-born-ali-ansari-is-closing-in-on-billionaire-status-at-25-5040490.html"
+  },
+  {
+    "id": "st-auto-003",
+    "slug": "leo-n-y-sol",
+    "name": "León Y Sol",
+    "logo": "",
+    "tagline": "A premium lifestyle brand producing additive-free tequila.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Unknown",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Food & Beverage",
+    "industries": [
+      "Food & Beverage"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "United States",
+    "hqRegion": "San Francisco",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from EIN Presswire.",
+    "founderIds": [],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "auto": true,
+    "sourceName": "EIN Presswire",
+    "sourceUrl": "https://www.einpresswire.com/article/957773103/le-n-y-sol-and-house-of-persia-launch-a-limited-edition-collection-built-on-persian-pride"
+  },
+  {
+    "id": "st-auto-004",
+    "slug": "rabbit-hole-spirits",
+    "name": "Rabbit Hole Spirits",
+    "logo": "",
+    "tagline": "Rabbit Hole Spirits produces creative craft bourbons and whiskeys using custom culinary recipes and varied grains.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Unknown",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Distilled Spirits",
+    "industries": [
+      "Distilled Spirits"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "United States",
+    "hqRegion": "Louisville",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from Whiskey Shenanigans.",
+    "founderIds": [
+      "pp-auto-005"
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-03",
+    "addedAt": "2026-12-03",
+    "auto": true,
+    "sourceName": "Whiskey Shenanigans",
+    "sourceUrl": "https://whiskeyshenanigans.com/how-iranian-immigrant-psychologist-kaveh-zamanian-turned-the-rabbit-hole-upside-down-or-how-to-build-a-great-bourbon/"
   }
 ]
