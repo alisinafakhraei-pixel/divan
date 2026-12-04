@@ -120,5 +120,36 @@
     "auto": true,
     "sourceName": "Whiskey Shenanigans",
     "sourceUrl": "https://whiskeyshenanigans.com/how-iranian-immigrant-psychologist-kaveh-zamanian-turned-the-rabbit-hole-upside-down-or-how-to-build-a-great-bourbon/"
+  },
+  {
+    "id": "st-auto-005",
+    "slug": "verneek",
+    "name": "Verneek",
+    "logo": "",
+    "tagline": "An enterprise AI commerce platform designed to optimize retail margins and assist consumer decision-making.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Unknown",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Enterprise Software",
+    "industries": [
+      "Enterprise Software"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "Unknown",
+    "hqRegion": "Unknown",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from Forbes.",
+    "founderIds": [
+      "pp-auto-006"
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-04",
+    "addedAt": "2026-12-04",
+    "auto": true,
+    "sourceName": "Forbes",
+    "sourceUrl": "https://www.divan.ac/"
   }
 ]
