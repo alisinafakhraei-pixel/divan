@@ -127,5 +127,31 @@
     "auto": true,
     "sourceName": "Whiskey Shenanigans",
     "sourceUrl": "https://whiskeyshenanigans.com/how-iranian-immigrant-psychologist-kaveh-zamanian-turned-the-rabbit-hole-upside-down-or-how-to-build-a-great-bourbon/"
+  },
+  {
+    "id": "pp-auto-006",
+    "slug": "nasrin-mostafazadeh",
+    "name": "Nasrin Mostafazadeh",
+    "picture": "",
+    "knownFor": "Verneek",
+    "knownForStartupId": "st-auto-005",
+    "title": "Co-founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "Unknown",
+    "bio": "Dr. Nasrin Mostafazadeh is an AI researcher and co-founder of enterprise AI startup Verneek.",
+    "additionalInfo": [
+      {
+        "label": "Source: Forbes",
+        "url": "https://www.divan.ac/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-04",
+    "viewCount": 0,
+    "addedAt": "2026-12-04",
+    "auto": true,
+    "sourceName": "Forbes",
+    "sourceUrl": "https://www.divan.ac/"
   }
 ]
