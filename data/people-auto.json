@@ -153,5 +153,31 @@
     "auto": true,
     "sourceName": "Forbes",
     "sourceUrl": "https://www.divan.ac/"
+  },
+  {
+    "id": "pp-auto-007",
+    "slug": "kayvon-jahanbakhsh",
+    "name": "Kayvon Jahanbakhsh",
+    "picture": "",
+    "knownFor": "Halfday Iced Tea",
+    "knownForStartupId": "st-auto-006",
+    "title": "Co-Founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Kayvon Jahanbakhsh is the co-founder of Halfday Iced Tea, which he started alongside Mike Lombardo following a battle with ulcerative colitis. He created the brand to offer low-sugar, digestive-supporting iced tea inspired by classic flavors.",
+    "additionalInfo": [
+      {
+        "label": "Source: Founder Rituals",
+        "url": "https://wholesomegoods.substack.com/p/founder-rituals-kayvon-jahanbakhsh"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-05",
+    "viewCount": 0,
+    "addedAt": "2026-12-05",
+    "auto": true,
+    "sourceName": "Founder Rituals",
+    "sourceUrl": "https://wholesomegoods.substack.com/p/founder-rituals-kayvon-jahanbakhsh"
   }
 ]
