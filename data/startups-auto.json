@@ -151,5 +151,36 @@
     "auto": true,
     "sourceName": "Forbes",
     "sourceUrl": "https://www.divan.ac/"
+  },
+  {
+    "id": "st-auto-006",
+    "slug": "halfday-iced-tea",
+    "name": "Halfday Iced Tea",
+    "logo": "",
+    "tagline": "Halfday produces gut-friendly iced teas formulated to deliver nostalgic flavors with reduced sugar and added fiber.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Unknown",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Food & Beverage",
+    "industries": [
+      "Food & Beverage"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "United States",
+    "hqRegion": "United States",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from Founder Rituals.",
+    "founderIds": [
+      "pp-auto-007"
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "auto": true,
+    "sourceName": "Founder Rituals",
+    "sourceUrl": "https://wholesomegoods.substack.com/p/founder-rituals-kayvon-jahanbakhsh"
   }
 ]
