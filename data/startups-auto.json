@@ -182,5 +182,34 @@
     "auto": true,
     "sourceName": "Founder Rituals",
     "sourceUrl": "https://wholesomegoods.substack.com/p/founder-rituals-kayvon-jahanbakhsh"
+  },
+  {
+    "id": "st-auto-007",
+    "slug": "summit-therapeutics-inc",
+    "name": "Summit Therapeutics Inc.",
+    "logo": "",
+    "tagline": "Summit Therapeutics develops oncology therapies, including the lung cancer drug ivonescimab.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Post-IPO",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Biotechnology",
+    "industries": [
+      "Biotechnology"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "",
+    "hqRegion": "",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from Nasdaq.",
+    "founderIds": [],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "auto": true,
+    "sourceName": "Nasdaq",
+    "sourceUrl": "https://www.billionaires.africa/2026/12/06/iranian-billionaire-maky-zanganeh-husband-gain-6-billion-as-cancer-drug-beats-mercks-keytruda/"
   }
 ]
