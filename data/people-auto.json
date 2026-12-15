@@ -179,5 +179,30 @@
     "auto": true,
     "sourceName": "Founder Rituals",
     "sourceUrl": "https://wholesomegoods.substack.com/p/founder-rituals-kayvon-jahanbakhsh"
+  },
+  {
+    "id": "pp-auto-008",
+    "slug": "fedra-fateh",
+    "name": "Fedra Fateh",
+    "picture": "",
+    "knownFor": "AI Art Lab",
+    "title": "CEO and co-founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Fedra Fateh is an attorney and advocate for AI literacy and gender equality in STEM. She leads initiatives combining art, technology, and social impact.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Dots",
+        "url": "https://datasummit.lu/news/meet-the-programme-committee-2026"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-15",
+    "viewCount": 0,
+    "addedAt": "2026-12-15",
+    "auto": true,
+    "sourceName": "The Dots",
+    "sourceUrl": "https://datasummit.lu/news/meet-the-programme-committee-2026"
   }
 ]
