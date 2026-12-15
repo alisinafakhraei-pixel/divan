@@ -371,5 +371,30 @@
     "submittedBy": "anonymous",
     "submittedAt": "2026-11-14",
     "status": "pending"
+  },
+  {
+    "id": "sub-1797312595448",
+    "kind": "startup",
+    "mode": "new",
+    "payload": {
+      "name": "Medora (مدورا)",
+      "tagline": "Windows clinic and patient management software for Iranian doctors, with a free start",
+      "website": "https://medora-apps.com/?utm_source=divan&utm_medium=directory&utm_campaign=listing",
+      "fundingRound": "Unknown",
+      "valuation": "",
+      "businessModel": "B2B",
+      "operatingStatus": "Active",
+      "hqCountry": "Iran",
+      "hqRegion": "",
+      "industries": "Healthcare, Software",
+      "mainCategory": "Healthtech",
+      "teamSize": "",
+      "foundedYear": "",
+      "founders": "Medora team",
+      "notes": "Medora is a Persian Windows app for running a doctor's clinic: patient records, appointments, printable prescriptions and invoices. It keeps working offline after the first sign-in and backs up to the cloud when connected. The plan is free to start (with caps on patients and monthly appointments); the paid Plus plan adds online booking requests, a public doctor page and a patient portal. It has no insurance e-prescription integration, no automatic SMS reminders and no specialty modules such as a dental chart or pregnancy chart. Windows 10/11 only. Website: https://medora-apps.com"
+    },
+    "submittedBy": "anonymous",
+    "submittedAt": "2026-12-15",
+    "status": "pending"
   }
 ]
