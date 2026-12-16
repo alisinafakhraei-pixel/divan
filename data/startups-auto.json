@@ -211,5 +211,34 @@
     "auto": true,
     "sourceName": "Nasdaq",
     "sourceUrl": "https://www.billionaires.africa/2026/12/06/iranian-billionaire-maky-zanganeh-husband-gain-6-billion-as-cancer-drug-beats-mercks-keytruda/"
+  },
+  {
+    "id": "st-auto-008",
+    "slug": "pear-vc",
+    "name": "Pear VC",
+    "logo": "",
+    "tagline": "Pear VC is an early-stage venture capital firm that invests in and supports ambitious startup founders.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Unknown",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Venture Capital",
+    "industries": [
+      "Venture Capital"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "United States",
+    "hqRegion": "United States",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from TBPN.",
+    "founderIds": [],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "auto": true,
+    "sourceName": "TBPN",
+    "sourceUrl": "https://podcasts.apple.com/au/podcast/war-on-cloudflare-apollo-elevates-john-zito-perfect/id1772360235?i=1000806642894"
   }
 ]
