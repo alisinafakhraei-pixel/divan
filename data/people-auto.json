@@ -204,5 +204,30 @@
     "auto": true,
     "sourceName": "The Dots",
     "sourceUrl": "https://datasummit.lu/news/meet-the-programme-committee-2026"
+  },
+  {
+    "id": "pp-auto-009",
+    "slug": "ivan-nikkhoo",
+    "name": "Ivan Nikkhoo",
+    "picture": "",
+    "knownFor": "Navigate Ventures",
+    "title": "Founder and Managing Partner",
+    "previousCompanies": [],
+    "segment": "VC",
+    "country": "United States",
+    "bio": "Ivan Nikkhoo is the founder and managing partner of Navigate Ventures, a venture firm focused on enterprise software investments. He previously worked in software investment banking and co-founded Vertex Systems.",
+    "additionalInfo": [
+      {
+        "label": "Source: Crunchbase News",
+        "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-18",
+    "viewCount": 0,
+    "addedAt": "2026-12-18",
+    "auto": true,
+    "sourceName": "Crunchbase News",
+    "sourceUrl": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/"
   }
 ]
