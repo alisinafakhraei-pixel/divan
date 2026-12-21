@@ -229,5 +229,31 @@
     "auto": true,
     "sourceName": "Crunchbase News",
     "sourceUrl": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/"
+  },
+  {
+    "id": "pp-auto-010",
+    "slug": "ali-kashani",
+    "name": "Ali Kashani",
+    "picture": "",
+    "knownFor": "Serve Robotics",
+    "knownForStartupId": "st-25",
+    "title": "Co-Founder & CEO",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Ali Kashani is the co-founder and CEO of Serve Robotics. He previously led robotics initiatives at Postmates and holds a PhD in robotics from the University of British Columbia.",
+    "additionalInfo": [
+      {
+        "label": "Source: GlobeNewswire",
+        "url": "https://secondnewsletter.substack.com/p/ali-kashani-co-founder-and-ceo-of"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-21",
+    "viewCount": 0,
+    "addedAt": "2026-12-21",
+    "auto": true,
+    "sourceName": "GlobeNewswire",
+    "sourceUrl": "https://secondnewsletter.substack.com/p/ali-kashani-co-founder-and-ceo-of"
   }
 ]
