@@ -396,5 +396,25 @@
     "submittedBy": "anonymous",
     "submittedAt": "2026-12-15",
     "status": "pending"
+  },
+  {
+    "id": "sub-1797951072179",
+    "kind": "person",
+    "mode": "new",
+    "payload": {
+      "name": "Mohammadhosein Soufi",
+      "title": "Founder",
+      "knownFor": "BRM",
+      "segment": "Emerging Startups",
+      "country": "Canada",
+      "bio": "MD, MPH | Founder, SmartMed | Applied Health Innovation & Care Systems",
+      "previousCompanies": "SmartMed/NotableShift",
+      "valuation": "For BRM, Not yet valued (Pre-commercial stage)",
+      "linkedin": "https://www.linkedin.com/in/drsoufi/",
+      "picture": "/api/uploads/people/pending-sub-1797951072179.jpg"
+    },
+    "submittedBy": "anonymous",
+    "submittedAt": "2026-12-22",
+    "status": "pending"
   }
 ]
