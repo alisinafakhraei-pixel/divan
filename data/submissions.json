@@ -416,5 +416,31 @@
     "submittedBy": "anonymous",
     "submittedAt": "2026-12-22",
     "status": "pending"
+  },
+  {
+    "id": "sub-1797951788370",
+    "kind": "startup",
+    "mode": "new",
+    "payload": {
+      "name": "‌BRM",
+      "tagline": "Soothing babies, supporting mothers.",
+      "website": "https://www.linkedin.com/in/mohammadhosein-soufi-51b844a2",
+      "fundingRound": "Pre-Seed",
+      "valuation": "\tNot yet established",
+      "businessModel": "B2C",
+      "operatingStatus": "Active",
+      "hqCountry": "Canada",
+      "hqRegion": "Toronto, Ontario",
+      "industries": "HealthTech, Consumer Products, Infant Care, Maternal Health, Hardware",
+      "mainCategory": "HealthTech",
+      "teamSize": "5",
+      "foundedYear": "2023",
+      "founders": "Dr. Mohammadhosein Soufi",
+      "notes": "BRM (LullaRide) is a Toronto-based, early-stage health innovation venture focused on developing an accessible and affordable infant-soothing system designed to reduce caregiver effort and support maternal well-being.\r\n\r\nOriginating from a real family need, the concept builds on two handmade prototypes and five months of practical family experience.\r\n\r\nA member venture of the University of Toronto’s Health Innovation Hub (H2i), BRM has established a multidisciplinary research and engineering team and presented its research poster at the 2026 CAMH womenmind Conference.\r\n\r\nThe project is currently advancing toward functional engineering prototype development, formal validation, and commercialization.",
+      "logo": "/api/uploads/startups/pending-sub-1797951788370.png"
+    },
+    "submittedBy": "anonymous",
+    "submittedAt": "2026-12-22",
+    "status": "pending"
   }
 ]
