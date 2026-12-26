@@ -240,5 +240,36 @@
     "auto": true,
     "sourceName": "TBPN",
     "sourceUrl": "https://podcasts.apple.com/au/podcast/war-on-cloudflare-apollo-elevates-john-zito-perfect/id1772360235?i=1000806642894"
+  },
+  {
+    "id": "st-auto-009",
+    "slug": "oasys-now",
+    "name": "OASYS NOW",
+    "logo": "",
+    "tagline": "OASYS NOW develops privacy-preserving software that allows hospitals to securely utilize patient records for research and care.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Seed",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Healthcare",
+    "industries": [
+      "Healthcare"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "Netherlands",
+    "hqRegion": "Delft",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 0,
+    "notes": "Added automatically from EU-Startups.",
+    "founderIds": [
+      "pp-auto-011"
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-26",
+    "addedAt": "2026-12-26",
+    "auto": true,
+    "sourceName": "EU-Startups",
+    "sourceUrl": "https://dealroom.co/news/184064-oasys-now-raises-3m-to-unlock-patient-records-for-research/"
   }
 ]
