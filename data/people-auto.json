@@ -255,5 +255,31 @@
     "auto": true,
     "sourceName": "GlobeNewswire",
     "sourceUrl": "https://secondnewsletter.substack.com/p/ali-kashani-co-founder-and-ceo-of"
+  },
+  {
+    "id": "pp-auto-011",
+    "slug": "nima-salami",
+    "name": "Nima Salami",
+    "picture": "",
+    "knownFor": "OASYS NOW",
+    "knownForStartupId": "st-auto-009",
+    "title": "Co-founder and Chief Executive Officer",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "Netherlands",
+    "bio": "Nima Salami is the co-founder and CEO of OASYS NOW. He founded the healthtech company inspired by his family's personal healthcare challenges after leaving Iran.",
+    "additionalInfo": [
+      {
+        "label": "Source: EU-Startups",
+        "url": "https://dealroom.co/news/184064-oasys-now-raises-3m-to-unlock-patient-records-for-research/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-26",
+    "viewCount": 0,
+    "addedAt": "2026-12-26",
+    "auto": true,
+    "sourceName": "EU-Startups",
+    "sourceUrl": "https://dealroom.co/news/184064-oasys-now-raises-3m-to-unlock-patient-records-for-research/"
   }
 ]
