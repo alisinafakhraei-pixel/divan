@@ -281,5 +281,30 @@
     "auto": true,
     "sourceName": "EU-Startups",
     "sourceUrl": "https://dealroom.co/news/184064-oasys-now-raises-3m-to-unlock-patient-records-for-research/"
+  },
+  {
+    "id": "pp-auto-012",
+    "slug": "shanaz-hemmati",
+    "name": "Shanaz Hemmati",
+    "picture": "",
+    "knownFor": "ZenBusiness",
+    "title": "Co-founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Shanaz Hemmati is an engineer and entrepreneur based in Texas. She is a co-founder of the Austin-based business platform ZenBusiness.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-29",
+    "viewCount": 0,
+    "addedAt": "2026-12-29",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/"
   }
 ]
