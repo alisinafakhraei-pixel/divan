@@ -306,5 +306,30 @@
     "auto": true,
     "sourceName": "The Persian Women",
     "sourceUrl": "https://persianwomen.org/news/"
+  },
+  {
+    "id": "pp-auto-013",
+    "slug": "nazanin-daneshvar",
+    "name": "Nazanin Daneshvar",
+    "picture": "",
+    "knownFor": "Angel Invest",
+    "title": "General Partner",
+    "previousCompanies": [],
+    "segment": "VC",
+    "country": "Germany",
+    "bio": "Nazanin Daneshvar is an investor and former entrepreneur who previously co-founded Takhfifan. Based in Berlin, she invests in early-stage software and AI startups across Europe and the US.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/nazanin-daneshvar-takhfifan-angel-invest/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2026-12-30",
+    "viewCount": 0,
+    "addedAt": "2026-12-30",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/nazanin-daneshvar-takhfifan-angel-invest/"
   }
 ]
