@@ -300,5 +300,36 @@
     "auto": true,
     "sourceName": "The Persian Women",
     "sourceUrl": "https://humantic.ai/public-profile/shanaz-hemmati-f453fe69272b8cf4"
+  },
+  {
+    "id": "st-auto-011",
+    "slug": "roybi",
+    "name": "ROYBI",
+    "logo": "",
+    "tagline": "ROYBI develops an AI-powered educational robot that teaches young children languages and early STEM skills.",
+    "teamSize": 0,
+    "website": "",
+    "fundingRound": "Seed",
+    "valuationTier": "Under $10M",
+    "mainCategory": "Edtech",
+    "industries": [
+      "Edtech"
+    ],
+    "businessModel": "B2B / B2C",
+    "hqCountry": "United States",
+    "hqRegion": "Silicon Valley",
+    "operatingStatus": "Active",
+    "companyType": "Startup",
+    "foundedYear": 2017,
+    "notes": "Added automatically from The Persian Women.",
+    "founderIds": [
+      "pp-auto-014"
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2027-01-01",
+    "addedAt": "2027-01-01",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/elnaz-sarraf-roybi-ai-robot/"
   }
 ]
