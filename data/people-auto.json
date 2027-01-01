@@ -331,5 +331,31 @@
     "auto": true,
     "sourceName": "The Persian Women",
     "sourceUrl": "https://persianwomen.org/news/nazanin-daneshvar-takhfifan-angel-invest/"
+  },
+  {
+    "id": "pp-auto-014",
+    "slug": "elnaz-sarraf",
+    "name": "Elnaz Sarraf",
+    "picture": "",
+    "knownFor": "ROYBI",
+    "knownForStartupId": "st-auto-011",
+    "title": "Founder and CEO",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Elnaz Sarraf is an entrepreneur who previously co-founded iBaby and serves as the founder and CEO of ROYBI. She grew up in Iran before pursuing her career in the United States.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/elnaz-sarraf-roybi-ai-robot/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2027-01-01",
+    "viewCount": 0,
+    "addedAt": "2027-01-01",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/elnaz-sarraf-roybi-ai-robot/"
   }
 ]
