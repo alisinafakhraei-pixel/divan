@@ -357,5 +357,83 @@
     "auto": true,
     "sourceName": "The Persian Women",
     "sourceUrl": "https://persianwomen.org/news/elnaz-sarraf-roybi-ai-robot/"
+  },
+  {
+    "id": "pp-auto-015",
+    "slug": "ghazaleh-madani",
+    "name": "Ghazaleh Madani",
+    "picture": "",
+    "knownFor": "CanChip",
+    "knownForStartupId": "st-auto-012",
+    "title": "Founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "Germany",
+    "bio": "Ghazaleh Madani moved from Isfahan to Potsdam in 2020 and founded CanChip. Her company grows human tumors on chips to assist in testing cancer drugs.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2027-01-02",
+    "viewCount": 0,
+    "addedAt": "2027-01-02",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
+  },
+  {
+    "id": "pp-auto-016",
+    "slug": "maryam-sadeghi",
+    "name": "Maryam Sadeghi",
+    "picture": "",
+    "knownFor": "MetaOptima",
+    "knownForStartupId": "st-auto-013",
+    "title": "Founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "Canada",
+    "bio": "Maryam Sadeghi founded MetaOptima, a company providing tools for dermatological monitoring. Her products include the MoleScope device and DermEngine software.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2027-01-02",
+    "viewCount": 0,
+    "addedAt": "2027-01-02",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
+  },
+  {
+    "id": "pp-auto-017",
+    "slug": "anoosheh-oskouian",
+    "name": "Anoosheh Oskouian",
+    "picture": "",
+    "knownFor": "Ship & Shore Environmental",
+    "knownForStartupId": "st-auto-014",
+    "title": "Founder",
+    "previousCompanies": [],
+    "segment": "Emerging Startups",
+    "country": "United States",
+    "bio": "Anoosheh Oskouian used her retirement savings to establish Ship & Shore Environmental. The company designs and manufactures systems to clean polluted factory air.",
+    "additionalInfo": [
+      {
+        "label": "Source: The Persian Women",
+        "url": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
+      }
+    ],
+    "status": "public",
+    "lastUpdatedAt": "2027-01-02",
+    "viewCount": 0,
+    "addedAt": "2027-01-02",
+    "auto": true,
+    "sourceName": "The Persian Women",
+    "sourceUrl": "https://persianwomen.org/news/persian-women-founders-to-know-2027/"
   }
 ]
