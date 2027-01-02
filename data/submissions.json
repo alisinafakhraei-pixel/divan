@@ -462,5 +462,31 @@
     "submittedBy": "anonymous",
     "submittedAt": "2026-12-22",
     "status": "pending"
+  },
+  {
+    "id": "sub-1798849086612",
+    "kind": "startup",
+    "mode": "new",
+    "payload": {
+      "name": "AI VIP",
+      "tagline": "A Persian-speaking AI team for Persian-owned businesses outside Iran.",
+      "website": "https://iranai.vip",
+      "fundingRound": "Unknown",
+      "valuation": "",
+      "businessModel": "B2B",
+      "operatingStatus": "Active",
+      "hqCountry": "Australia",
+      "hqRegion": "Brisbane",
+      "industries": "artificial intelligence, small business software",
+      "mainCategory": "artificial intelligence",
+      "teamSize": "",
+      "foundedYear": "2026",
+      "founders": "Ryan Prince",
+      "notes": "AI VIP is a team of Persian-speaking AI advisers for small Persian-owned businesses outside Iran. They prepare customer replies, Instagram posts, online shop tasks and Google visibility work, and you approve it.",
+      "logo": "/api/uploads/startups/pending-sub-1798849086612.png"
+    },
+    "submittedBy": "anonymous",
+    "submittedAt": "2027-01-02",
+    "status": "pending"
   }
 ]
